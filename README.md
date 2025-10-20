@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Dipa 👋</h1>
 <p align="center">
- 🎓 Junior Developer · ☁️ Cloud Enthusiast · 🎯 System Explorer
+ 🎓 Junior Software Engineer · ☁️ Cloud Enthusiast · 🎯 System Explorer
 </p>
 
 ---
